@@ -1,0 +1,197 @@
+.hero {
+  background: linear-gradient(#00000099, #00000099),
+              url('https://i.pinimg.com/1200x/4a/2a/60/4a2a6003b0005b200ca159285b9bc77d.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  background-color: #bbc4cd;
+}
+
+.hero-box.box.p{
+  width: 100px;
+}
+
+body {
+      font-family: 'Poppins', sans-serif;
+      background: #bbc4cd;
+      margin: 0;
+      padding: 0;
+        }
+      
+        p.subtitle {
+            text-align: center;
+            color: #777;
+            margin-bottom: 40px;
+        }
+
+        .price-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .carda {
+            background: #737c86;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 8px 20px #00000014;
+            transition: 0.3s ease;
+        }
+
+        .carda:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px #00000026;
+        }
+
+        .carda h2 {
+            color: #444;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-size: 32px;
+            font-weight: bold;
+            color: #e7af22;
+            margin: 15px 0;
+        }
+
+        .card ul {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+            color: #555;
+        }
+
+        .card ul li {
+            margin-bottom: 10px;
+        }
+
+        .btnpaket {
+            background: white;
+            color: #000000;
+            border: none;
+            padding: 12px 40px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .btnpaket:hover {
+            background: #ffd500;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #999;
+            font-size: 14px;
+        }
+
+.profile-card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow:  20px 25px #0000001a;
+    }
+
+    .profile-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: white;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.social:hover {
+  transform: translateY(-6px) scale(1.05);
+}
+
+/* WARNA BRAND ASLI */
+.instagram { background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af); }
+.whatsapp { background: #25D366; }
+.tiktok { background: linear-gradient(45deg, #000000, #25f4ee, #fe2c55); }
+
+.cards{
+  border-radius:20px;
+}
+
+
+.services {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Efek membal yang elegan */
+    cursor: pointer;
+}
+
+.services:hover {
+    transform: translateY(-15px) scale(1.03); /* Naik ke atas dan sedikit membesar */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3) !important; /* Bayangan lebih dalam */
+    background-color: #5a626a !important; /* Warna sedikit berubah saat disentuh */
+}
+
+/* Animasi Icon di dalam Service */
+.services:hover i {
+    transform: rotate(10deg) scale(1.2);
+    transition: 0.3s;
+    color: #ffd500; /* Warna icon berubah saat hover */
+}
+
+.btn-glass {
+  padding: 12px 30px;
+  background: #7e949e33;
+  backdrop-filter: blur(5px);
+  color: #fff5f5;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50px; /* Lonjong */
+  font-weight: 500;
+  transition: 0.3s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-glass:hover {
+  background: rgba(255, 255, 255, 0.4);
+  border: 1px solid #ffffff;
+  letter-spacing: 2px; /* Memberi efek melebar sedikit */
+}
+
+.music-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    background: #4a4a4a; /* Warna abu-abu tema Anda */
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.music-btn:hover {
+    transform: scale(1.1);
+    background: #ffd500; /* Warna kuning saat hover */
+    color: #000;
+}
